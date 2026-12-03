@@ -1,0 +1,99 @@
+    1  pwd
+    2  mkdir bioinfo_practice_Week1
+    3  ls
+    4  explore .exe .
+    5  explorer .exe.
+    6  explorer .exe .
+    7  explorer.exe .
+    8  pwd
+    9  ls
+   10  cd /mnt/c/Users/PAVANI/Desktop
+   11  cd /mnt/c/Users/PAVANI/Desktop/Downloads
+   12  cd /mnt/c/Users/PAVANI/Downloads
+   13  cd /mnt/c/Users/PAVANI/Downloads/BT_Gate2027
+   14  cd~
+   15  cd ~
+   16  cd /mnt/c/Users/PAVANI/Downloads
+   17  ls
+   18  ls *BT_Gate
+   19  explorer.exe "SciComm syllabus"
+   20  explorer.exe ."BT_GATE2027_Syllabus.pdf" 
+   21  cd /mnt/c/Users/PAVANI/Downloads/ls
+   22  ls
+   23  explorer.exe ."BT_GATE2027_Syllabus.pdf"
+   24  explorer.exe "BT_GATE2027_Syllabus.pdf"
+   25  pwd
+   26  cd/ home/pavanieemani
+   27  cd/
+   28  cd/ home
+   29  cd ~
+   30  explorer.exe .
+   31  ls
+   32  cd
+   33  mkdir bioinfo_practice_Week2
+   34  ls
+   35  explorer.exe .
+   36  cd ..
+   37  cd ~
+   38  cd ..
+   39  cd ~
+   40  explorer.exe .
+   41  cd /mnt/D:\NCS Paper work/ls
+   42  cd/mnt/
+   43  cd /mnt/D/NCS Paper work/ls
+   44  cd / desktop
+   45  cd /mnt/d
+   46  ls
+   47  explorer .exe"NCS Paper work"
+   48  explorer .exe "NCS Paper work"/
+   49  explorer.exe 'NCS Paper work'/
+   50  explorer.exe 'NCS Paper work'
+   51  ls
+   52  cd/mnt/NCS Paper work
+   53  explorer.exe 'NCS Paper work
+   54  explorer.exe 'NCS Paper work'ls
+   55   explorer.exe 'NCS Paper work'
+   56  '
+   57  ls
+   58  explorer.exe 'NCS Paper work'/ls
+   59  pwd
+   60  exprorer .exe.
+   61  explorer.exe .
+   62  pwd
+   63  explorer.exe .
+   64  ls
+   65  cd/'NCS Paper work'/
+   66  cd "NCS Paper work"/
+   67  ls
+   68  cd/'Raw data Final.docx' 
+   69  cd "Raw data Final"
+   70  explorer. exe "Raw data Final.docx" 
+   71  explorer.exe "Raw data Final.docx"
+   72  grep "find common dna sequence"
+   73  cd ~
+   74  ls
+   75  explorer.exe .
+   76  cd ~
+   77  explorer.exe .
+   78  ls
+   79  cd 'Bioinfo 30days challenge'
+   80  ls
+   81  explorer. exe.
+   82  explorer. exe 'bioinfo_practice_Week1
+   83  explorer. exe 'bioinfo_practice_Week1'
+   84  cd 'bioinfo_practice_Week1'
+   85  cd ~
+   86  wsl
+   87  cd ~
+   88  ls
+   89  cd 'Bioinfo 30days challenge'/
+   90  ls
+   91  cd 'bioinfo_practice_Week1'
+   92  ls
+   93  explorer. exe.
+   94  explorer.exe .
+   95  ls
+   96  grep ">" sequence.fasta
+   97* 
+   98  cd ..
+   99  history > day1_commands.txt
