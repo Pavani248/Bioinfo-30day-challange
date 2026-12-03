@@ -86,14 +86,12 @@
    86  wsl
    87  cd ~
    88  ls
-   89  cd 'Bioinfo 30days challenge'/
+   89  cd Bioinfo\ 30days\ challenge/
    90  ls
-   91  cd 'bioinfo_practice_Week1'
+   91  cd bioinfo_practice_Week1
    92  ls
-   93  explorer. exe.
-   94  explorer.exe .
-   95  ls
-   96  grep ">" sequence.fasta
-   97* 
-   98  cd ..
-   99  history > day1_commands.txt
+   93  head sequence.fasta
+   94  grep 'GC' sequence.fasta
+   95  cd ..
+   96  history >da1_commands.txt
+   97  history >day1_commands.txt
